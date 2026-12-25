@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나홀로 사령관</title>
+<meta name="description" content="나 혼자 움직이고 병력은 알아서 싸우는 iPhone 전략 게임, 나홀로 사령관">
+<style>
+  :root {
+    --bg: #fffaf5; --fg: #2b2420; --muted: #6b5f57; --line: #eadfd6;
+    --card: #ffffff; --accent: #c4561f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1715; --fg: #f1e9e3; --muted: #b5a89f; --line: #3a312c;
+      --card: #24201d; --accent: #f08a4b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    word-break: keep-all; overflow-wrap: anywhere; -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 56px; }
+  .app { color: var(--accent); font-weight: 700; margin: 0; }
+  h1 { font-size: 2.1rem; line-height: 1.25; margin: .1em 0 .3em; }
+  .lead { font-size: 1.15rem; margin: 0 0 1.6em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 12px 0; }
+  .card p { margin: 0; }
+  ul { padding-left: 1.2em; margin: 0; }
+  li { margin: .25em 0; }
+  a { color: var(--accent); }
+  nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; }
+  nav a {
+    flex: 1 1 200px; text-align: center; padding: 14px 16px; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--card); font-weight: 700; text-decoration: none;
+  }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 3em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="app">iPhone 전략 게임</p>
+  <h1>나홀로 사령관</h1>
+  <p class="lead">움직이는 건 나 하나, 병력은 알아서 싸워요.</p>
+
+  <div class="card">
+    <ul>
+      <li>수정을 캐고, 기지를 짓고, 병력을 모아 나가요.</li>
+      <li>행성을 돌며 저마다 버릇이 다른 적 사령관과 겨뤄요.</li>
+      <li>확률 뽑기가 없어요.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <p>로그인하지 않아도 할 수 있어요. Apple·Google·Game Center 로그인은 저장을 지키고 되찾는 데만 써요.</p>
+  </div>
+
+  <nav>
+    <a href="privacy.html">개인정보 처리방침</a>
+    <a href="support.html">문의·계정 지우기</a>
+  </nav>
+
+  <footer>© 2026 Jericho Heritage Joint · <a href="mailto:jerichoheritagejoint@gmail.com">jerichoheritagejoint@gmail.com</a></footer>
+</main>
+</body>
+</html>
